@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alex Morgan | Web Developer Portfolio</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: Arial, Helvetica, sans-serif; line-height: 1.6; color: #1f2937; background: #f9fafb; }
+    header { background: #4f46e5; color: #fff; padding: 20px 6%; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; }
+    header h1 { font-size: 1.5rem; }
+    nav ul { list-style: none; display: flex; gap: 20px; }
+    nav a { color: #fff; text-decoration: none; font-weight: bold; }
+    nav a:hover { text-decoration: underline; }
+    main { max-width: 1000px; margin: 0 auto; padding: 0 6%; }
+    section { padding: 40px 0; }
+    h2 { color: #4f46e5; margin-bottom: 16px; border-bottom: 2px solid #e5e7eb; padding-bottom: 6px; }
+    .about { display: flex; gap: 24px; align-items: center; flex-wrap: wrap; }
+    .about img { width: 150px; height: 150px; border-radius: 50%; }
+    .about img { flex-shrink: 0; }
+    .about > div { flex: 1; min-width: 260px; }
+    .skills ul { display: flex; flex-wrap: wrap; gap: 10px; list-style: none; }
+    .skills li { background: #e0e7ff; color: #3730a3; padding: 6px 14px; border-radius: 999px; font-weight: bold; }
+    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; }
+    article { background: #fff; border-radius: 10px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,.1); }
+    article img { width: 100%; display: block; }
+    article div { padding: 14px 16px 18px; }
+    article h3 { margin-bottom: 6px; }
+    form { display: grid; gap: 12px; max-width: 520px; }
+    label { font-weight: bold; }
+    input, textarea { width: 100%; padding: 10px; border: 1px solid #d1d5db; border-radius: 6px; font: inherit; }
+    button { background: #4f46e5; color: #fff; border: 0; padding: 12px; border-radius: 6px; font-size: 1rem; cursor: pointer; }
+    button:hover { background: #3730a3; }
+    footer { background: #1f2937; color: #d1d5db; text-align: center; padding: 20px; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Alex Morgan</h1>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="about" class="about">
+      <img src="images/avatar.png" alt="Illustrated avatar of Alex Morgan, a web developer">
+      <div>
+        <h2>About Me</h2>
+        <p>Hi, I'm <strong>Alex</strong>, a beginner <em>front-end web developer</em> who loves turning ideas into clean, accessible web pages. I am currently learning HTML, CSS and JavaScript and building small projects to practise.</p>
+      </div>
+    </section>
+
+    <section id="skills" class="skills">
+      <h2>Skills</h2>
+      <ul>
+        <li>HTML5</li>
+        <li>CSS3</li>
+        <li>JavaScript</li>
+        <li>Git &amp; GitHub</li>
+        <li>Responsive Design</li>
+        <li>Accessibility</li>
+      </ul>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="cards">
+        <article>
+          <img src="images/p1.png" alt="Bar chart illustrating the Weather Dashboard project">
+          <div>
+            <h3>Weather Dashboard</h3>
+            <p>A responsive dashboard that shows a five-day forecast using a public weather API.</p>
+          </div>
+        </article>
+        <article>
+          <img src="images/p2.png" alt="Phone screen with list rows illustrating the To-Do App project">
+          <div>
+            <h3>To-Do App</h3>
+            <p>A simple task manager with add, complete and delete actions built in vanilla JavaScript.</p>
+          </div>
+        </article>
+        <article>
+          <img src="images/p3.png" alt="Framed landscape picture illustrating the Photo Gallery project">
+          <div>
+            <h3>Photo Gallery</h3>
+            <p>A CSS Grid gallery that adapts from one to four columns depending on screen width.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <form action="#" method="post">
+        <div>
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" placeholder="Your name" required>
+        </div>
+        <div>
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required>
+        </div>
+        <div>
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="How can I help?" required></textarea>
+        </div>
+        <button type="submit">Send Message</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Alex Morgan. Built with HTML &amp; CSS.</p>
+  </footer>
+
+</body>
+</html>
